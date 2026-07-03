@@ -1,0 +1,5 @@
+services:
+  sftp:
+    volumes:
+      - ./data/stars/upload:/home/stars/upload
+      - ./data/stars/.ssh/keys:/home/stars/.ssh/keys
